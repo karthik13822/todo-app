@@ -36,3 +36,28 @@
     transform: rotate(360deg);
   }
 }
+ul{
+  list-style-type: none;
+  padding-left: 0;
+}
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search-card {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.search-card input {
+  border: none;
+  box-shadow: none;
+}
+
+.search-card input:focus {
+  box-shadow: none;
+}
